@@ -1,2 +1,2 @@
 # ds_class
-Data Science Class (Adnexio)
+Data Science Class
